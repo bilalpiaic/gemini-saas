@@ -20,10 +20,9 @@ description: "Task list template for feature implementation"
 
 ## Path Conventions
 
-- **Single project**: `src/`, `tests/` at repository root
-- **Web app**: `backend/src/`, `frontend/src/`
+- **Web app**: `backend/src/`, `frontend/src/` (Primary structure)
 - **Mobile**: `api/src/`, `ios/src/` or `android/src/`
-- Paths shown below assume single project - adjust based on plan.md structure
+- Paths shown below assume web app structure - adjust based on plan.md structure
 
 <!-- 
   ============================================================================
@@ -48,9 +47,10 @@ description: "Task list template for feature implementation"
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Create project structure per implementation plan
-- [ ] T002 Initialize [language] project with [framework] dependencies
-- [ ] T003 [P] Configure linting and formatting tools
+- [ ] T001 Create project structure (`backend/`, `frontend/`) per implementation plan
+- [ ] T002 [P] Initialize FastAPI backend in `backend/` with `uv`
+- [ ] T003 [P] Initialize Next.js frontend in `frontend/`
+- [ ] T004 [P] Configure linting and formatting for both backend and frontend
 
 ---
 
